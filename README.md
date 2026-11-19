@@ -110,6 +110,8 @@ For me, the goal is not just to use AI, but to understand how it works and devel
 
 📫 How to reach me: sunnyjoseph9354@gmail.com
 
+🌐 Website: https://eateggsai.blogspot.com/
+
 😄 Pronouns: He/Him
 
 ⚡ Fun fact: I'm building my own language models to understand AI from the inside out.
