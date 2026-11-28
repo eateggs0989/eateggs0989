@@ -1,83 +1,73 @@
-### Hi there 👋 I'm Sunny Joseph
+# Hi there 👋 I'm Sunny Joseph
 
-### Independent AI Researcher | Language Models | AI Systems
+**Independent AI Researcher | Language Models | AI Systems**
+
+I'm a developer from India passionate about understanding how technology works and building things from the ground up.
+
+I work under two identities: **EatEggsStudio** for software and game development, and **eateggslab** for AI research and language model development.
 
 ## About Me
 
-I'm an independent AI researcher and developer focused on researching, understanding, and building language models from scratch. And you can also call me eateggslab
+- 🔬 Researching and building language models from scratch.
+- 🧠 Exploring transformer architectures, neural networks, and deep learning.
+- 💻 Developing software applications and AI-powered systems.
+- 🎮 Building games and experimenting with new technologies.
 
-My primary work centers around **eateggsAI**, an ongoing research project through which I explore the foundations of language modeling, transformer architectures, neural networks, and the principles behind training modern language models.
+I believe in learning by building — understanding the foundations of technology through hands-on research and experimentation.
 
-My approach is to learn by building — studying existing architectures, exploring their implementations, experimenting with training methodologies, and developing my own models through hands-on research.
+## My Research — eateggsAI
 
-Alongside my model research, I develop software applications and AI systems, with an interest in eventually integrating my own models into practical applications and real-world systems.
+**[eateggsAI — Experimental Language Model](https://github.com/eateggs0989/eateggsAI-49.34M)**
 
-## 🔬 My Research
+eateggsAI is my ongoing research project focused on understanding and building language models from scratch.
 
-My main research interest is understanding how language models work at their core and developing the knowledge and skills required to build increasingly capable models of my own.
+My current experimental model, **eateggsAI-49.34M**, is a GPT-style language model developed using PyTorch.
 
-My work and learning focus on:
+My research focuses on:
 
-- Language model architecture and development
-- GPT-style decoder-only transformers
+- GPT-style transformer architectures
 - Model training and optimization
 - Tokenization and dataset engineering
-- Neural network fundamentals
+- Neural networks and language modeling
 - Training pipelines and inference
-- Studying modern LLM architectures and implementations
 
-## 🧠 My Primary Project — eateggsAI
+I'm continuously learning from research papers, modern LLM architectures, and open-source implementations to improve my understanding of AI.
 
-[**eateggsAI — Experimental Language Model**](https://github.com/eateggs0989/eateggsAI-49.34M)
+## Engineering Projects
 
-eateggsAI is my ongoing research project focused on building and training language models from scratch.
+Alongside my research, I develop software applications and systems.
 
-My current best base model, **eateggsAI-49.34M**, is an experimental GPT-style language model developed using PyTorch.
+| Project | Description |
+|---|---|
+| [eateggsAI-49.34M](https://github.com/eateggs0989/eateggsAI-49.34M) | Experimental GPT-style language model built using PyTorch. |
+| [LAN Chat Application](https://github.com/eateggs0989/LAN-Chat-Application) | Real-time LAN messaging with file sharing and image previews. |
+| [EGGGuard](https://github.com/eateggs0989/EGGGuard-Releases) | Privacy-focused file encryption application. |
 
-Through this project, I explore the fundamental components of language models, study existing architectures and implementations, and experiment with different approaches to model development and training.
+## My Two Development Identities
 
-I am continuously learning from modern language models, research papers, and publicly available implementations, including GPT-2, LLaMA, DeepSeek, and other open-source models.
+### EatEggsStudio
 
-My goal is to understand the ideas and engineering principles behind these systems and use that knowledge to inform my own model research.
+My identity for software development, application development, and game development.
 
-eateggsAI represents my ongoing journey of learning, experimentation, and developing language models of my own.
+My goal is to build useful software products, create engaging games, and turn ideas into practical experiences.
 
-## 📊 My GitHub Stats
+### eateggslab
 
+My identity for artificial intelligence, language models, and technology research.
 
-<!-- GitHub Stats -->
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=eateggs0989&show_icons=true&theme=tokyonight)
+Through eateggslab, I experiment with machine learning, develop language models, explore AI technologies, and share what I learn through research and projects.
 
-<!-- GitHub Streak -->
-![GitHub Streak](https://streak-stats.demolab.com/?user=eateggs0989&theme=tokyonight)
+Both identities represent my work as an independent developer and researcher.
 
-<!-- Top Languages -->
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=eateggs0989&layout=compact&theme=tokyonight)
+## Currently Working On
 
+- Researching and developing eateggsAI language models.
+- Exploring transformer architectures and model training.
+- Experimenting with datasets, tokenization, and training methodologies.
+- Developing software applications and AI-powered systems.
+- Learning how to integrate language models into practical applications.
 
-## ⚙️ Engineering Projects
-
-Alongside my research, I develop software applications and systems:
-
-- [**eateggsAI-49.34M**](https://github.com/eateggs0989/eateggsAI-49.34M) — An experimental GPT-style language model built and trained from scratch using PyTorch.
-- [**LAN Chat Application**](https://github.com/eateggs0989/LAN-Chat-Application) — A real-time LAN chat application featuring messaging, file sharing, image previews, and code visualization.
-- [**EGGGuard**](https://github.com/eateggs0989/EGGGuard-Releases) — A privacy-focused file encryption application designed to protect and share files through encrypted containers.
-
-## 🔭 Currently Working On
-
-- Researching and developing new eateggsAI language models.
-- Exploring transformer architectures and language model training.
-- Studying modern LLM implementations to deepen my understanding of model design.
-- Experimenting with dataset preparation, tokenization, and training methodologies.
-- Developing software systems and exploring how my own models can eventually power applications.
-
-## 🎯 My Research Vision
-
-My goal is to develop increasingly capable language models through continuous research, experimentation, and a deeper understanding of the foundations of modern AI.
-
-I want to understand not only how to use existing AI systems, but how they are designed, trained, and developed — and apply that knowledge to building models of my own.
-
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 **AI / ML:** PyTorch, Transformers, Language Modeling
 
@@ -85,33 +75,36 @@ I want to understand not only how to use existing AI systems, but how they are d
 
 **Development:** Flask, Flutter, Git, CUDA
 
-## 💡 Philosophy
+## My Research Vision
 
-I believe in learning by building, experimenting, and understanding technology at its foundations.
+My goal is to develop increasingly capable language models through continuous research, experimentation, and a deeper understanding of modern AI.
 
-For me, the goal is not just to use AI, but to understand how it works and develop the ability to build it myself.
+I want to understand not only how to use existing AI systems, but also how they are designed, trained, and developed — and apply that knowledge to building models of my own.
 
 **Researching. Experimenting. Building eateggsAI.**
+
 ---
 
-<!--
-**eateggs0989/eateggs0989** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+## Connect With Me
 
-🔭 I’m currently researching and developing eateggsAI, my experimental language model project.
+- 📫 Email: [sunnyjoseph9354@gmail.com](mailto:sunnyjoseph9354@gmail.com)
+- 🌐 Website: [eateggsai.blogspot.com](https://eateggsai.blogspot.com/)
+- 🤝 Open to collaborating on language models, AI research, and deep learning projects.
+- 💬 Ask me about PyTorch, transformer architectures, language modeling, and AI development.
+- 😄 Pronouns: He/Him
 
-🌱 I’m currently learning and exploring LLM architectures, model training, and the foundations of modern AI. and Making App as a side Projects  
+⚡ **Fun fact:** I'm building my own language models to understand AI from the inside out.
 
-👯 I’m interested in collaborating on language models, AI research, and deep learning projects.
+---
 
-🤔 I’m exploring how to build and train increasingly capable language models from scratch.
+## GitHub Stats
 
-💬 Ask me about PyTorch, transformer architectures, language modeling, and AI development.
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=eateggs0989&show_icons=true&theme=tokyonight)
 
-📫 How to reach me: sunnyjoseph9354@gmail.com
+![GitHub Streak](https://streak-stats.demolab.com/?user=eateggs0989&theme=tokyonight)
 
-🌐 Website: https://eateggsai.blogspot.com/
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=eateggs0989&layout=compact&theme=tokyonight)
 
-😄 Pronouns: He/Him
+---
 
-⚡ Fun fact: I'm building my own language models to understand AI from the inside out.
+*Thanks for visiting my profile!*
