@@ -4,7 +4,7 @@
 
 ## About Me
 
-I'm an independent AI researcher and developer focused on researching, understanding, and building language models from scratch.
+I'm an independent AI researcher and developer focused on researching, understanding, and building language models from scratch. And you can also call me eateggslab
 
 My primary work centers around **eateggsAI**, an ongoing research project through which I explore the foundations of language modeling, transformer architectures, neural networks, and the principles behind training modern language models.
 
